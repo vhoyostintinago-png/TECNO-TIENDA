@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECNO TIENDA</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <div class="Titulo1">
+ 
+		<img src="TN1.png"width="1300"height="500px">
+		
+    </div>
+	
+    <div class="menu">
+	    <ul>
+		   <li><a href="index.html">Inicio</a></li>
+           <li><a href="Audifonos.html"> Audifonos</a></li>
+           <li><a href="Mause.html"> Mause</a></li>
+	       <li><a href="Portatiles.html"> Portatiles</a></li>
+        </ul>
+	 </div>
+    <div class="contenedor-flex">
+        
+		
+	
+        <div class="producto">
+               <img src="AD3.jpg" alt="Audifonos">
+			   <h3>Audifonos</h3>
+			   <p>Precio:$23.000</P>
+			   <button onclick="agregar('Audifonos',23000)">
+			    Agregar al carrito
+			   </button>
+		</div>
+		<div class="producto">
+               <img src="MOS3.jpg"alt="Mause">
+			   <h3>Mause</h3>
+			   <p>precio:$100.000</P>
+               <button onclick="agregar('Mause',1000000)">
+			    Agregar al carrito
+			   </button>
+        </div>
+
+
+        
+
+        <div class="producto">
+               <img src="Portatil1.jpg" alt="Portatiles">
+			   <h3>Portatiles</h3>
+			   <p>precio: $800.000</p>
+                <button onclick="agregar('Portatiles',800000)">
+			    Agregar al carrito
+			   </button>
+        </div>
+			
+	</div>
+  
+	<div class="carrito">
+	    <h2>Mi carrito de compras</h2>
+		
+		<ul id="lista-carrito"></ul>
+		
+		<p>Total: $<span id="total">0</span></p>
+		
+		<button onclick="vaciarCarrito()">
+		  vaciar carrito
+		</button>
+	</div>
+    
+	 <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M0USE</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+<div class="Titulo1">
+ 
+		<img src="TN1.png"width="1300"height="500px">
+		
+    </div>
+	<div class="Titulo2">
+    </div>
+    <div class="menu">
+	    <ul>
+		   <li><a href="index.html">Inicio</a></li>
+           <li><a href="Audifonos.html"> Audifonos</a></li>
+           <li><a href="#"> Mause</a></li>
+	       <li><a href="Portatiles.html"> Portatiles</a></li>
+        </ul>
+	 </div>
+    <div class="contenedor-flex">
+        
+		
+	
+        <div class="producto">
+               <img src="Mouse1.jpg" alt="Mouse">
+			   <h3>Audifonos</h3>
+			   <p>Precio:$60.000</P>
+			   <button onclick="agregar('Mouse',60.000)">
+			    Agregar al carrito
+			   </button>
+		</div>
+		<div class="producto">
+               <img src="Mouse2.jpg"alt="Mouse">
+			   <h3>Mause</h3>
+			   <p>precio:$400.000</P>
+               <button onclick="agregar('Mouse',400.000)">
+			    Agregar al carrito
+			   </button>
+        </div>
+			
+	</div>
+	
+	<div class="caracteristicas">
+	
+	    <p>
+		   MAUSE INALAMBRICO PRO		   
+		</P>
+	    <ol class="lista-caracteristicas">
+		   <li><strong>- Conexion inalambrica,sin cables</strong></li>
+		   <li><strong>-Sensor precio asta 1600 DPL</strong></li>
+		   <li><strong>-Bateria de larga duracion</strong></li>
+		   <li><strong>-Diseño comodo y ergonomico</strong></li>
+		   <li><strong>-Funciona con PC,laptop y celular</strong></li>
+		   <li><strong>-Botones silenciosos.</strong></li>
+		   
+        </ol>		 
+		 
+	</div>
+  
+	<div class="carrito">
+	    <h2>Mi carrito de compras</h2>
+		
+		<ul id="lista-carrito"></ul>
+		
+		<p>Total: $<span id="total">0</span></p>
+		
+		<button onclick="vaciarCarrito()">
+		  vaciar carrito
+		</button>
+	</div>
+    
+	 <script src="script.js"></script>
+
+
+	
+</body>
+</html>
